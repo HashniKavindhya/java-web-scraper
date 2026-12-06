@@ -1,0 +1,13 @@
+target/
+headlines.csv
+*.class
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sql
+*.dump
+*.bak
+private*/
+portfolio-screenshots/
